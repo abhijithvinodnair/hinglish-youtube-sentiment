@@ -6,15 +6,26 @@ A data analytics capstone that classifies the sentiment of Hinglish (Hindi-Engli
 Creators cannot read every comment. Hinglish has no standard spelling, which makes it hard for standard English sentiment tools.
 
 ## Approach
-Clean data → EDA → classical ML and a neural network → test on unseen comments and entirely new videos → priority reading list → optional Gemini briefing
+Clean data → EDA → classical ML and a neural network → test on unseen comments and entirely new videos → priority reading list → Gemini briefing
 
 ## Repository
-| Path | Contents |
+| File | Contents |
 |---|---|
-| `notebooks/hinglish_youtube_capstone.ipynb` | Full analysis; also builds the report and slides |
-| `data/` | Dataset copy |
-| `docs/` | Project report and presentation (created by the notebook) |
-| `images/`, `outputs/` | Charts and metrics (created by the notebook) |
+| [hinglish_youtube_capstone.ipynb](hinglish_youtube_capstone.ipynb) | Full analysis with results |
+| [Project_Report.docx](Project_Report.docx) | Project report |
+| [Presentation.pptx](Presentation.pptx) | Slides |
+| [yt_hinglish_comments_dataset.csv](yt_hinglish_comments_dataset.csv) | Dataset copy |
+| [metrics.json](metrics.json) | Results from the run |
+| `00_workflow.png` to `08_triage.png` | Charts |
+
+## Results
+| Measure | Value |
+|---|---|
+| Test macro F1 | 0.67 |
+| Macro F1 on entirely new videos | 0.60 |
+| Negative comments found by reading the top 30% | 54% |
+
+![Priority reading curve](08_triage.png)
 
 ## Run it
 1. Open the notebook in Google Colab.
@@ -28,5 +39,5 @@ Clean data → EDA → classical ML and a neural network → test on unseen comm
 - This is a reading aid, not an automatic moderation tool.
 
 ## Credits
-- **Dataset:** [Hinglish YouTube Comments Sentiment Dataset](https://huggingface.co/datasets/shae2977/hinglish-youtube-sentiments-dataset) by shae2977, 2026, CC-BY-4.0. The copy in `data/` is unmodified.
+- **Dataset:** [Hinglish YouTube Comments Sentiment Dataset](https://huggingface.co/datasets/shae2977/hinglish-youtube-sentiments-dataset) by shae2977, 2026, CC-BY-4.0. The CSV copy here is unmodified.
 - **AI assistance:** An AI coding assistant helped draft the code and documentation.
