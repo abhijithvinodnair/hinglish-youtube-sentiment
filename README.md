@@ -12,8 +12,8 @@ Clean data → EDA → classical ML and a neural network → test on unseen comm
 | File | Contents |
 |---|---|
 | [hinglish_youtube_capstone.ipynb](hinglish_youtube_capstone.ipynb) | Full analysis with results |
-| [Project_Report.docx](Project_Report.docx) | Project report |
-| [Presentation.pptx](Presentation.pptx) | Slides |
+| [Project_Report.docx](Capstone_Project_Report.pdf) | Project report |
+| [Presentation.pptx](Capstone_Presentation.pdf) | Slides |
 | [yt_hinglish_comments_dataset.csv](yt_hinglish_comments_dataset.csv) | Dataset copy |
 | [metrics.json](metrics.json) | Results from the run |
 | `00_workflow.png` to `08_triage.png` | Charts |
