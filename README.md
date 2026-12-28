@@ -24,7 +24,9 @@ Clean data → EDA → classical ML and a neural network → test on unseen comm
 ## Limitations
 - Labels measure sentiment, not toxicity, and come from a single annotator.
 - The data covers 23 entertainment videos. The date the comments were written is not stated.
+- Some identity terms are associated with negative comments in this data, so a fairness check is needed before real use.
 - This is a reading aid, not an automatic moderation tool.
 
 ## Credits
 - **Dataset:** [Hinglish YouTube Comments Sentiment Dataset](https://huggingface.co/datasets/shae2977/hinglish-youtube-sentiments-dataset) by shae2977, 2026, CC-BY-4.0. The copy in `data/` is unmodified.
+- **AI assistance:** An AI coding assistant helped draft the code and documentation.

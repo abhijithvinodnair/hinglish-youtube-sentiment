@@ -1,0 +1,35 @@
+{
+  "comments": 3170,
+  "videos": 23,
+  "sentiment_share_pct": {
+    "Negative": 44.8,
+    "Neutral": 24.2,
+    "Positive": 31.0
+  },
+  "negative_share_by_video_pct": [
+    6,
+    69
+  ],
+  "model": "Logistic regression (words + characters)",
+  "test_macro_f1": 0.67,
+  "macro_f1_new_videos": 0.6,
+  "negatives_found_reading_top_30_pct": 54,
+  "question_mark_pct": {
+    "Negative": 3.0,
+    "Neutral": 12.3,
+    "Positive": 2.0
+  },
+  "hardest_class": "Neutral",
+  "test_accuracy": 0.6890756302521008,
+  "test_f1_interval": [
+    0.6341239093691432,
+    0.713826296123309
+  ],
+  "genai": {
+    "status": "Completed",
+    "gemini_f1": 0.8119664492078286,
+    "model_f1": 0.7561002297844404,
+    "briefing": "Insights:\nFirst, across 3170 comments on 23 videos, sentiment is 44.8 percent negative, 31.0 percent positive, and 24.2 percent neutral.\nSecond, negative comment share ranges between 6 and 69 percent across videos.\nThird, question marks appear in 12.3 percent of neutral comments, 3.0 percent of negative comments, and 2.0 percent of positive comments.\n\nActions:\nFirst, read the top 30 percent of comments to find 54 percent of negatives.\nSecond, inspect videos reaching the 69 percent negative share.\nThird, review neutral comments containing question marks.\n\nLimitation:\nThe logistic regression model has a test macro F1 of 0.67, drops to 0.6 on new videos, and neutral is the hardest class.",
+    "unverified": []
+  }
+}
