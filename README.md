@@ -40,4 +40,3 @@ Clean data → EDA → classical ML and a neural network → test on unseen comm
 
 ## Credits
 - **Dataset:** [Hinglish YouTube Comments Sentiment Dataset](https://huggingface.co/datasets/shae2977/hinglish-youtube-sentiments-dataset) by shae2977, 2026, CC-BY-4.0. The CSV copy here is unmodified.
-- **AI assistance:** An AI coding assistant helped draft the code and documentation.
